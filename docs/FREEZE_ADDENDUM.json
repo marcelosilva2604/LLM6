@@ -8,8 +8,8 @@
   "modified": "2026-12-23T11:04:04-03:00"
  },
  "src/build_supplement.py": {
-  "sha256": "1ad40ccaf4c88dfaf4521867dc9e3005beb05b7575706bdfe532cd198a901330",
-  "modified": "2026-12-23T13:34:22-03:00"
+  "sha256": "a78921202eb5c9cef9281828a4b391a253cce86d73f74c89aa71393dda20ad13",
+  "modified": "2026-12-23T23:26:15-03:00"
  },
  "src/reason_arm.py": {
   "sha256": "dce7682909db7e54e6f0cea7c1859bc0fa363cdca55d4ff900d96863f101b916",
@@ -64,24 +64,24 @@
   "modified": "2026-12-23T11:49:26-03:00"
  },
  "docs/API_ARM_SPEC.md": {
-  "sha256": "edf5e0afeadc548fdfdf8089759f86a51072af421c6cb3c403ea6cc6d1d77955",
-  "modified": "2026-12-23T13:20:11-03:00"
+  "sha256": "89454a42ed04ad5850dab42fd1797a4d7b6a5bdaae58e598d4be4b5011b70a58",
+  "modified": "2026-12-23T23:27:11-03:00"
  },
  "src/run_local_cap.py": {
   "sha256": "a67aa3a309fc5db4d187a4f2ecc27c6c9b8a1f7cebf8080b85767695594a66fc",
   "modified": "2026-12-23T12:16:16-03:00"
  },
  "docs/MUSE_ARM_SPEC.md": {
-  "sha256": "42f1e4ac1dab3dc2b5c01d1a51915a7097efe9e1bd7121c66a8e098cffce57c9",
-  "modified": "2026-12-23T13:34:28-03:00"
+  "sha256": "0cb046686eaa64adda2ae8ae6da4d970a40ee66ba5bce7fd71ee164acf21af51",
+  "modified": "2026-12-23T23:27:11-03:00"
  },
  "data/items_muse_subset.jsonl": {
   "sha256": "26235456636799c65c9fc0d84d7dde1533caa14aaf0390aec90be7afc1dea35a",
   "modified": "2026-12-23T12:19:43-03:00"
  },
  "docs/tripod_llm_map.json": {
-  "sha256": "77f1160410bbfb1b431e5874e27380580fd90399115d318c7e7cb5567ad68585",
-  "modified": "2026-12-23T13:34:28-03:00"
+  "sha256": "0f55ef20df0d801e8f9b5618cd50d31d13c779182b6197798af1b6e0088c206b",
+  "modified": "2026-12-23T23:26:05-03:00"
  },
  "data/items_posthoc.jsonl": {
   "sha256": "88414ff2f4f39e611d6fcb02323942fd3e021c2952e49dcaf0b352ef4469c7f7",
@@ -92,8 +92,8 @@
   "modified": "2026-12-23T13:18:17-03:00"
  },
  "manuscript/format_docx.py": {
-  "sha256": "b42e6e083c033fce421e05873ed20ff54d7db09a52650ec8e0b3746afd36ba13",
-  "modified": "2026-12-23T11:16:56-03:00"
+  "sha256": "aadbe35c68764ffcaf481ced75f7e052c158e22ae4b9fa298c6b94469875e400",
+  "modified": "2026-12-23T23:05:22-03:00"
  },
  "manuscript/build_manuscript.sh": {
   "sha256": "af35f98a1a972ab1d20cc8b1985cd052d40743c13c9445d1c76dce024dcef7dc",

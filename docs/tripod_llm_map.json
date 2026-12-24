@@ -4,8 +4,8 @@
   "topic": "Title: identify study as developing/fine-tuning/evaluating an LLM; task, target population, outcome",
   "applicable": "yes",
   "status": "reported",
-  "where": "Title (00_front.md)",
-  "note": "Evaluation, local LLMs, and task named; no target population or predicted outcome exists (simulation)."
+  "where": "Title",
+  "note": "Evaluation, local and hosted LLMs, and task named; no target population or predicted outcome exists (simulation)."
  },
  {
   "item": "2a",
@@ -315,25 +315,25 @@
   "item": "13",
   "topic": "Ethics committee approval and informed consent or waiver",
   "applicable": "yes",
-  "status": "partly",
+  "status": "reported",
   "where": "Methods 2.1",
-  "note": "States synthetic data, no participants; no statement that approval was not required or sought."
+  "note": "States synthetic data, no participants, and that ethics committee approval was not required."
  },
  {
   "item": "14a",
   "topic": "Source of funding and role of funders",
   "applicable": "yes",
-  "status": "not reported",
-  "where": "-",
-  "note": "Not found in manuscript parts or submission/Manuscript.md; title page not seen."
+  "status": "reported",
+  "where": "Title page",
+  "note": "No funding declared."
  },
  {
   "item": "14b",
   "topic": "Conflicts of interest and financial disclosures for all authors",
   "applicable": "yes",
-  "status": "not reported",
-  "where": "-",
-  "note": "Not found in manuscript parts or submission/Manuscript.md; title page not seen."
+  "status": "reported",
+  "where": "Title page; submission form",
+  "note": "None declared."
  },
  {
   "item": "14c",
@@ -356,15 +356,15 @@
   "topic": "Availability of the study data",
   "applicable": "yes",
   "status": "reported",
-  "where": "Data and Code Availability (05_back.md)",
-  "note": "Items and raw outputs as Supplementary Material."
+  "where": "Data and Code Availability",
+  "note": "Items, raw outputs, and scored results in a public repository (https://github.com/marcelosilva2604/LLM6)."
  },
  {
   "item": "14f",
   "topic": "Availability of code to reproduce results",
   "applicable": "yes",
   "status": "reported",
-  "where": "Data and Code Availability (05_back.md); Text S1",
+  "where": "Data and Code Availability; Text S1",
   "note": ""
  },
  {

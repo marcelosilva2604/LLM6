@@ -30,5 +30,5 @@ Each script states its usage in its docstring and expects the folder layout `dat
 
 - `data/`: generated items with answer keys (`items_main*.jsonl` for the main run, `items_posthoc*.jsonl`, `items_reason.jsonl`, and `items_muse_subset.jsonl` for the later arms).
 - `results/raw*/`: raw model outputs, one file per model. `results/scored*.csv` and `results/strict_scored*.csv`: outputs scored against the keys. The other `results/*.csv` and `results/api/`, `results/muse/`: summary tables.
-- `docs/FREEZE.json` and `docs/FREEZE_ADDENDUM.json`: SHA-256 hashes of code and item files recorded before the main run and before later additions. The hash list also names the rule-extraction file used to build the item templates, which is not distributed here.
+- `docs/FREEZE.json` and `docs/FREEZE_ADDENDUM.json`: SHA-256 hashes of code and item files recorded before the main run and before later additions. The hash lists also name files that are not distributed here (the rule-extraction file used to build the item templates and the scripts that build the manuscript and supplement documents).
 - `docs/*_ARM_SPEC.md`: specifications of the post hoc arms. `docs/tripod_llm_map.json`: mapping of reporting items (TRIPOD-LLM).

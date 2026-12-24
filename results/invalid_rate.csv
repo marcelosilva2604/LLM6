@@ -1,0 +1,10 @@
+model,n,invalid
+gemma3:27b,1278,0.0
+glm-4.7-flash:latest,1278,0.0
+granite4.2:30b-q4_K_M,1278,0.0
+medgemma:27b-it-q4_K_M,1278,0.0
+mistral-small3.2:24b,1278,0.0
+nemotron-3.5-lightning:30b-a3b-q4_K_M,1278,0.0
+olmo-3:32b,1278,1.0
+phi4:14b,1278,0.0
+qwen3.8:27b-q4_K_M,1278,0.0

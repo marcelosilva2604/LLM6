@@ -1,0 +1,5 @@
+model,rule,control,explicit,implicit,recall,stated,stated_not_applied,stated_not_applied_control_ok
+muse-glimmer-1.5:30b-q4_K,F02,1.0,0.6875,0.9375,1.0,True,False,False
+muse-glimmer-1.5:30b-q4_K,H01,1.0,1.0,1.0,1.0,True,False,False
+muse-glimmer-1.5:30b-q4_K,H03,1.0,1.0,1.0,1.0,True,False,False
+muse-glimmer-1.5:30b-q4_K,H07,1.0,0.875,1.0,1.0,True,False,False

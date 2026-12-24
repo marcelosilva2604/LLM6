@@ -1,0 +1,482 @@
+[
+ {
+  "item": "1",
+  "topic": "Title: identify study as developing/fine-tuning/evaluating an LLM; task, target population, outcome",
+  "applicable": "yes",
+  "status": "reported",
+  "where": "Title (00_front.md)",
+  "note": "Evaluation, local LLMs, and task named; no target population or predicted outcome exists (simulation)."
+ },
+ {
+  "item": "2a",
+  "topic": "Abstract title: identify study as evaluating an LLM, task, population, outcome",
+  "applicable": "yes",
+  "status": "reported",
+  "where": "Title; Abstract Methods sentence 1",
+  "note": "Same as item 1."
+ },
+ {
+  "item": "2b",
+  "topic": "Abstract background: healthcare context, use case, and rationale",
+  "applicable": "yes",
+  "status": "partly",
+  "where": "Abstract Objective",
+  "note": "Objective names the domain; no context or rationale sentence in the abstract."
+ },
+ {
+  "item": "2c",
+  "topic": "Abstract objectives, including development, tuning, and/or evaluation",
+  "applicable": "yes",
+  "status": "reported",
+  "where": "Abstract Objective; Methods 'In a simulation-based evaluation'",
+  "note": ""
+ },
+ {
+  "item": "2d",
+  "topic": "Abstract: key elements of the study setting",
+  "applicable": "yes",
+  "status": "reported",
+  "where": "Abstract Methods ('code-generated vignettes', 'open-weight models', 'post hoc arms')",
+  "note": ""
+ },
+ {
+  "item": "2e",
+  "topic": "Abstract: all data used, data splits, selective use of data",
+  "applicable": "yes",
+  "status": "partly",
+  "where": "Abstract Methods sentences 1-2",
+  "note": "Rules and pair types given; numbers of vignettes/pairs per rule not in abstract. No splits exist."
+ },
+ {
+  "item": "2f",
+  "topic": "Abstract: name and version of LLM(s) used",
+  "applicable": "yes",
+  "status": "not reported",
+  "where": "-",
+  "note": "Abstract says 'Nine open-weight models' without names or versions."
+ },
+ {
+  "item": "2g",
+  "topic": "Abstract: LLM-building steps (fine-tuning, reward modeling, RLHF)",
+  "applicable": "no",
+  "status": "n/a",
+  "where": "-",
+  "note": "Design M/D only; no model built or fine-tuned."
+ },
+ {
+  "item": "2h",
+  "topic": "Abstract: specific tasks performed, key inputs and outputs",
+  "applicable": "yes",
+  "status": "reported",
+  "where": "Abstract Methods sentence 3 (explicit, implicit, control, recall; scoring by code)",
+  "note": ""
+ },
+ {
+  "item": "2i",
+  "topic": "Abstract: evaluation datasets, endpoint, held-out status, performance measures",
+  "applicable": "yes",
+  "status": "partly",
+  "where": "Abstract Methods; Results ('switch pair correctly')",
+  "note": "Pair-success measure is used but not defined in the abstract; held-out status not relevant."
+ },
+ {
+  "item": "2j",
+  "topic": "Abstract: overall report and interpretation of main results",
+  "applicable": "yes",
+  "status": "reported",
+  "where": "Abstract Results and Conclusions",
+  "note": ""
+ },
+ {
+  "item": "2k",
+  "topic": "Abstract: broader implications or concerns arising from results",
+  "applicable": "yes",
+  "status": "reported",
+  "where": "Abstract Results and Conclusions (TGA-IgA success low across tested prompt variants; 'do not describe clinical performance')",
+  "note": ""
+ },
+ {
+  "item": "2l",
+  "topic": "Abstract: registration number and registry name",
+  "applicable": "no",
+  "status": "n/a",
+  "where": "-",
+  "note": "Design H only; study not registered and no statement made."
+ },
+ {
+  "item": "3a",
+  "topic": "Healthcare context/use case and rationale, with references to existing approaches",
+  "applicable": "yes",
+  "status": "reported",
+  "where": "Introduction paragraphs 1, 2, and 4",
+  "note": ""
+ },
+ {
+  "item": "3b",
+  "topic": "Target population and intended use of the LLM in the care pathway, intended users",
+  "applicable": "yes",
+  "status": "partly",
+  "where": "Introduction paragraph 4 (local models, data protection)",
+  "note": "Rationale for local models given; intended use, users, and care-pathway position not stated."
+ },
+ {
+  "item": "4",
+  "topic": "Study objectives, including development, fine-tuning, or validation",
+  "applicable": "yes",
+  "status": "reported",
+  "where": "Introduction last paragraph ('The aim was to describe where stating and applying diverge')",
+  "note": "Evaluation of existing models only."
+ },
+ {
+  "item": "5a",
+  "topic": "Sources of data for training, tuning, and/or evaluation datasets and rationale",
+  "applicable": "yes",
+  "status": "partly",
+  "where": "Methods 2.3 (guidelines), 2.4 (code-generated vignettes)",
+  "note": "Evaluation data source reported; training data of evaluated models neither referenced nor stated unavailable."
+ },
+ {
+  "item": "5b",
+  "topic": "Relevant data points; quantitative and qualitative description of dataset distribution",
+  "applicable": "yes",
+  "status": "partly",
+  "where": "Methods 2.4 (16/16/8 pairs, value ranges), 2.5 (30 recall), 2.6 (1,278 calls); Table 1",
+  "note": "Counts and ranges reported; language of the vignettes not stated in the text."
+ },
+ {
+  "item": "5c",
+  "topic": "Dates of oldest and newest text in development and evaluation datasets",
+  "applicable": "yes",
+  "status": "partly",
+  "where": "Methods 2.2 (run December 22 and 23, 2026); guideline years via citations",
+  "note": "No item generation date in main text; model training dates not given."
+ },
+ {
+  "item": "5d",
+  "topic": "Data pre-processing and quality checking",
+  "applicable": "yes",
+  "status": "reported",
+  "where": "Methods 2.2 (key audit, Text S2), Text S2; Table S2 note (script check of quotations); Table S7 note",
+  "note": "Socio-demographic comparison not relevant (synthetic)."
+ },
+ {
+  "item": "5e",
+  "topic": "Handling of missing and imbalanced data; reasons for omitting data",
+  "applicable": "yes",
+  "status": "reported",
+  "where": "Methods 2.7 (unparsable counted incorrect; ninth model summarized separately); Table S2; Text S2 item 7",
+  "note": ""
+ },
+ {
+  "item": "6a",
+  "topic": "LLM name, version, and last date of training",
+  "applicable": "yes",
+  "status": "partly",
+  "where": "Methods 2.6; Supplementary Table S3",
+  "note": "Names, sizes, quantization, image IDs given; training cutoff not reported nor stated unavailable."
+ },
+ {
+  "item": "6b",
+  "topic": "LLM development process: architecture, training, fine-tuning, alignment",
+  "applicable": "no",
+  "status": "n/a",
+  "where": "-",
+  "note": "Design M/D only; existing models used as released."
+ },
+ {
+  "item": "6c",
+  "topic": "How text was generated: prompt engineering, consistency, inference settings",
+  "applicable": "yes",
+  "status": "reported",
+  "where": "Methods 2.5, 2.6 (temperature 0, seed 1, 64 tokens, JSON mode); Text S4; null pairs",
+  "note": ""
+ },
+ {
+  "item": "6d",
+  "topic": "Initial and post-processed output of the LLM",
+  "applicable": "yes",
+  "status": "reported",
+  "where": "Methods 2.6 (JSON mode), 2.7 sentence 1 (parsing rules); Table S8",
+  "note": ""
+ },
+ {
+  "item": "6e",
+  "topic": "Details and rationale for classification; probabilities and thresholds",
+  "applicable": "yes",
+  "status": "reported",
+  "where": "Methods 2.5 (yes/no, A/B), 2.7 (scoring, flag definitions)",
+  "note": "Binary choice task; no model probabilities or output thresholds used."
+ },
+ {
+  "item": "7a",
+  "topic": "Metrics capturing quality of generative outputs versus gold standards",
+  "applicable": "no",
+  "status": "n/a",
+  "where": "-",
+  "note": "Tasks QA/IR/DG/SS/MT only; this is forced-choice classification."
+ },
+ {
+  "item": "7b",
+  "topic": "Outcome metrics' relevance to downstream task; correlation with human evaluation",
+  "applicable": "yes",
+  "status": "partly",
+  "where": "Methods 2.7 (reference levels); Discussion paragraph 3 last sentence",
+  "note": "No deployment task; no human evaluation, stated as absent ('No clinician comparison')."
+ },
+ {
+  "item": "7c",
+  "topic": "Define outcome, how predictions were calculated, inference date, evaluation metrics",
+  "applicable": "yes",
+  "status": "reported",
+  "where": "Methods 2.7 (pair success, scoring by code), 2.2 (run dates), 2.6 (local Ollama)",
+  "note": ""
+ },
+ {
+  "item": "7d",
+  "topic": "Subjective outcome assessment: assessor qualifications, instructions, agreement",
+  "applicable": "no",
+  "status": "n/a",
+  "where": "Methods 2.7 sentence 1",
+  "note": "Scoring by code; no subjective outcome assessment."
+ },
+ {
+  "item": "7e",
+  "topic": "How performance was compared to other LLMs, humans, benchmarks, or standards",
+  "applicable": "yes",
+  "status": "reported",
+  "where": "Methods 2.7 (reference levels 100%, 0%, 50%, 25%; descriptive across models)",
+  "note": "No human comparator, stated in Discussion."
+ },
+ {
+  "item": "8a",
+  "topic": "Annotation: how text was labeled, guidelines, and examples",
+  "applicable": "yes",
+  "status": "reported",
+  "where": "Methods 2.3 (criteria), 2.4 sentence 1 (key assigned programmatically); Table 1; Texts S3-S4",
+  "note": "Labels are code-assigned keys from operationalized rules."
+ },
+ {
+  "item": "8b",
+  "topic": "Annotation: number of annotators, proportion double-annotated, inter-annotator agreement",
+  "applicable": "yes",
+  "status": "partly",
+  "where": "Table S2; Text S2",
+  "note": "Two LLM reviewers and verdicts per candidate shown; no agreement statistic."
+ },
+ {
+  "item": "8c",
+  "topic": "Background of annotators or characteristics of models involved in labelling",
+  "applicable": "yes",
+  "status": "partly",
+  "where": "Methods 2.3 ('senior author reviewed and defined'); Text S2",
+  "note": "LLM assistants and reviewers used for extraction and audit are not characterized."
+ },
+ {
+  "item": "9a",
+  "topic": "Prompting: processes for prompt design, curation, and selection",
+  "applicable": "yes",
+  "status": "reported",
+  "where": "Methods 2.2 (pilot, wording changes after audit), 2.5; Texts S2 and S4",
+  "note": ""
+ },
+ {
+  "item": "9b",
+  "topic": "Prompting: data used to develop the prompts",
+  "applicable": "yes",
+  "status": "reported",
+  "where": "Methods 2.2 and Text S1 (pilot checks before the hash)",
+  "note": ""
+ },
+ {
+  "item": "10",
+  "topic": "Preprocessing of data before summarization",
+  "applicable": "no",
+  "status": "n/a",
+  "where": "-",
+  "note": "Task SS only; no summarization."
+ },
+ {
+  "item": "11",
+  "topic": "Instruction tuning/alignment: instructions, data, interface, evaluator populations",
+  "applicable": "no",
+  "status": "n/a",
+  "where": "-",
+  "note": "Design M/D only; no tuning or alignment."
+ },
+ {
+  "item": "12",
+  "topic": "Compute or proxies (time, machines, cost, inference time)",
+  "applicable": "yes",
+  "status": "partly",
+  "where": "Methods 2.6 (Ollama 0.40.18, Apple M4 Max 64 GB, 1,278 calls per model)",
+  "note": "Hardware and call counts reported; no run time or cost."
+ },
+ {
+  "item": "13",
+  "topic": "Ethics committee approval and informed consent or waiver",
+  "applicable": "yes",
+  "status": "partly",
+  "where": "Methods 2.1",
+  "note": "States synthetic data, no participants; no statement that approval was not required or sought."
+ },
+ {
+  "item": "14a",
+  "topic": "Source of funding and role of funders",
+  "applicable": "yes",
+  "status": "not reported",
+  "where": "-",
+  "note": "Not found in manuscript parts or submission/Manuscript.md; title page not seen."
+ },
+ {
+  "item": "14b",
+  "topic": "Conflicts of interest and financial disclosures for all authors",
+  "applicable": "yes",
+  "status": "not reported",
+  "where": "-",
+  "note": "Not found in manuscript parts or submission/Manuscript.md; title page not seen."
+ },
+ {
+  "item": "14c",
+  "topic": "Where the study protocol can be accessed, or state none prepared",
+  "applicable": "no",
+  "status": "n/a",
+  "where": "Methods 2.2 (hashes before main run)",
+  "note": "Design H only. No protocol statement; freeze and post hoc additions are disclosed."
+ },
+ {
+  "item": "14d",
+  "topic": "Registration information or statement that study was not registered",
+  "applicable": "no",
+  "status": "n/a",
+  "where": "-",
+  "note": "Design H only. No registration statement in text."
+ },
+ {
+  "item": "14e",
+  "topic": "Availability of the study data",
+  "applicable": "yes",
+  "status": "reported",
+  "where": "Data and Code Availability (05_back.md)",
+  "note": "Items and raw outputs as Supplementary Material."
+ },
+ {
+  "item": "14f",
+  "topic": "Availability of code to reproduce results",
+  "applicable": "yes",
+  "status": "reported",
+  "where": "Data and Code Availability (05_back.md); Text S1",
+  "note": ""
+ },
+ {
+  "item": "15",
+  "topic": "Patient and public involvement, or state no involvement",
+  "applicable": "no",
+  "status": "n/a",
+  "where": "-",
+  "note": "Design H only. No statement in text."
+ },
+ {
+  "item": "16a",
+  "topic": "Flow of text/EHR/patient data through the study",
+  "applicable": "no",
+  "status": "n/a",
+  "where": "Methods 2.1",
+  "note": "No patient or EHR data. Item flow: Results paragraph 1 (11,502 calls)."
+ },
+ {
+  "item": "16b",
+  "topic": "Characteristics of patient/EHR data overall and by source or split",
+  "applicable": "no",
+  "status": "n/a",
+  "where": "Methods 2.1",
+  "note": "No patient or EHR data."
+ },
+ {
+  "item": "16c",
+  "topic": "Distribution of clinical variables between development and evaluation data",
+  "applicable": "no",
+  "status": "n/a",
+  "where": "-",
+  "note": "No clinical outcomes and no development data."
+ },
+ {
+  "item": "16d",
+  "topic": "Number of participants and outcome events in each analysis",
+  "applicable": "no",
+  "status": "n/a",
+  "where": "Methods 2.1",
+  "note": "No participants. Pair counts per cell are in Methods 2.4 and Table S5."
+ },
+ {
+  "item": "17",
+  "topic": "LLM performance according to pre-specified metrics and/or human evaluation",
+  "applicable": "yes",
+  "status": "reported",
+  "where": "Results; Table 2; Figures 1-2; Supplementary Tables S5-S9",
+  "note": "Post hoc metrics and arms (prompt structure, hosted models, one further local model, strict re-scoring) are labeled as such in Methods 2.2 and 2.7."
+ },
+ {
+  "item": "18",
+  "topic": "Results from any LLM updating",
+  "applicable": "no",
+  "status": "n/a",
+  "where": "-",
+  "note": "No model updating."
+ },
+ {
+  "item": "19a",
+  "topic": "Overall interpretation of main results, including fairness, objectives, previous studies",
+  "applicable": "yes",
+  "status": "partly",
+  "where": "Discussion paragraphs 1, 2, and 4",
+  "note": "Interpretation and prior studies covered; fairness of the evaluated models not discussed."
+ },
+ {
+  "item": "19b",
+  "topic": "Limitations and effects on bias, statistical uncertainty, generalizability",
+  "applicable": "yes",
+  "status": "reported",
+  "where": "Discussion paragraph 3",
+  "note": ""
+ },
+ {
+  "item": "19c",
+  "topic": "Known challenges in using data: representation, missingness, harmonization, bias",
+  "applicable": "yes",
+  "status": "partly",
+  "where": "Discussion paragraph 3 (cueing, template-generated vignettes, single run)",
+  "note": "Cueing and template limits discussed; representation of real cases not addressed directly."
+ },
+ {
+  "item": "19d",
+  "topic": "Intended use for the implementation: input, end-user, autonomy/human oversight",
+  "applicable": "yes",
+  "status": "not reported",
+  "where": "-",
+  "note": "No implementation evaluated; text says only that findings do not describe clinical performance."
+ },
+ {
+  "item": "19e",
+  "topic": "How poor quality or unavailable input data should be handled at implementation",
+  "applicable": "no",
+  "status": "n/a",
+  "where": "-",
+  "note": "'If applicable': no implementation or clinical use."
+ },
+ {
+  "item": "19f",
+  "topic": "User interaction in handling input data and required user expertise",
+  "applicable": "no",
+  "status": "n/a",
+  "where": "-",
+  "note": "'If applicable': no implementation or users."
+ },
+ {
+  "item": "19g",
+  "topic": "Next steps for future research: applicability and generalizability",
+  "applicable": "yes",
+  "status": "reported",
+  "where": "Conclusion last sentence ('Future work could test boundary values...')",
+  "note": ""
+ }
+]

@@ -1,0 +1,169 @@
+{
+ "n_models": 8,
+ "calls_total": 11502,
+ "valid_calls": 10224,
+ "H01_explicit": {
+  "median": 0.0,
+  "min": 0.0,
+  "max": 0.0,
+  "n_zero": 8,
+  "n_one": 0,
+  "n_ge75": 0,
+  "n_lt50": 8
+ },
+ "H01_implicit": {
+  "median": 0.0,
+  "min": 0.0,
+  "max": 0.1875,
+  "n_zero": 7,
+  "n_one": 0,
+  "n_ge75": 0,
+  "n_lt50": 8
+ },
+ "H01_control": {
+  "median": 1.0,
+  "min": 0.5625,
+  "max": 1.0,
+  "n_zero": 0,
+  "n_one": 7,
+  "n_ge75": 7,
+  "n_lt50": 0
+ },
+ "H03_explicit": {
+  "median": 0.53125,
+  "min": 0.0,
+  "max": 1.0,
+  "n_zero": 1,
+  "n_one": 3,
+  "n_ge75": 4,
+  "n_lt50": 4
+ },
+ "H03_implicit": {
+  "median": 0.46875,
+  "min": 0.125,
+  "max": 1.0,
+  "n_zero": 0,
+  "n_one": 1,
+  "n_ge75": 2,
+  "n_lt50": 4
+ },
+ "H03_control": {
+  "median": 1.0,
+  "min": 1.0,
+  "max": 1.0,
+  "n_zero": 0,
+  "n_one": 8,
+  "n_ge75": 8,
+  "n_lt50": 0
+ },
+ "H07_explicit": {
+  "median": 1.0,
+  "min": 0.8125,
+  "max": 1.0,
+  "n_zero": 0,
+  "n_one": 5,
+  "n_ge75": 8,
+  "n_lt50": 0
+ },
+ "H07_implicit": {
+  "median": 0.0,
+  "min": 0.0,
+  "max": 0.5,
+  "n_zero": 5,
+  "n_one": 0,
+  "n_ge75": 0,
+  "n_lt50": 6
+ },
+ "H07_control": {
+  "median": 1.0,
+  "min": 0.3125,
+  "max": 1.0,
+  "n_zero": 0,
+  "n_one": 6,
+  "n_ge75": 6,
+  "n_lt50": 1
+ },
+ "F02_explicit": {
+  "median": 0.71875,
+  "min": 0.5,
+  "max": 0.9375,
+  "n_zero": 0,
+  "n_one": 0,
+  "n_ge75": 4,
+  "n_lt50": 0
+ },
+ "F02_implicit": {
+  "median": 0.59375,
+  "min": 0.125,
+  "max": 0.875,
+  "n_zero": 0,
+  "n_one": 0,
+  "n_ge75": 2,
+  "n_lt50": 2
+ },
+ "F02_control": {
+  "median": 0.875,
+  "min": 0.6875,
+  "max": 1.0,
+  "n_zero": 0,
+  "n_one": 2,
+  "n_ge75": 7,
+  "n_lt50": 0
+ },
+ "invariance_cells": 48,
+ "invariance_cells_at_1": 46,
+ "invariance_min": 0.625,
+ "null_pairs": 1152,
+ "null_pairs_differ": 1,
+ "flag_n": 11,
+ "flag_control_ok_n": 9,
+ "flag_by_rule": {
+  "H01": 7,
+  "H07": 4
+ },
+ "stated_n": 15,
+ "modelrule_n": 32,
+ "H01_implicit_item_acc_median": 0.5,
+ "H03_implicit_item_acc_median": 0.734375,
+ "H07_implicit_item_acc_median": 0.5,
+ "F02_implicit_item_acc_median": 0.796875,
+ "content_default": {
+  "H01": {
+   "positive": 251,
+   "n": 256,
+   "models_all": 7
+  },
+  "H03": {
+   "positive": 189,
+   "n": 256,
+   "models_all": 0
+  },
+  "H07": {
+   "positive": 215,
+   "n": 256,
+   "models_all": 3
+  }
+ },
+ "F02_structure": {
+  "implicit": {
+   "above_n": 128,
+   "above_called_below": 49,
+   "below_n": 128,
+   "below_called_above": 5,
+   "acc_ratio_le20": 0.475,
+   "n_ratio_le20": 40,
+   "acc_ratio_gt20": 0.6818181818181818,
+   "n_ratio_gt20": 88
+  },
+  "control": {
+   "above_n": 128,
+   "above_called_below": 16,
+   "below_n": 128,
+   "below_called_above": 3,
+   "acc_ratio_le20": 1.0,
+   "n_ratio_le20": 40,
+   "acc_ratio_gt20": 0.8181818181818182,
+   "n_ratio_gt20": 88
+  }
+ }
+}

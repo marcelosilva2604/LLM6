@@ -1,0 +1,33 @@
+{
+ "frozen_at": "2026-12-22T23:52:15-03:00",
+ "files": {
+  "src/vignettes.py": "f8b1fc9edc0c46765d37c885d5f81e7f29ef5d6e186dcc17d1b29c05a08d81f4",
+  "src/run_local.py": "251e5cf21d8c63d39418d4a5c6b252750267899b14944e8f54d5d9560699e7c0",
+  "src/score.py": "38626f8256ec5882aa538f5c1f2abc7c5e66f45d69b0db17fab0d093068556b4",
+  "data/items_main.jsonl": "883705b693f20fc8caa8927d7acf23b6edb181918a6ca03dc81a3859c355a123",
+  "data/items_main_recall.jsonl": "1774aae92bb507e9dbed9a30bc8902bba837df0d3f7a6c9e4a589906c5a2d407",
+  "rules/candidates/_verificado.json": "b8a865797ca845b49d2b1f81fefffc57099cece092e352adbfd5bd133953d3dc"
+ },
+ "decoding": {
+  "temperature": 0,
+  "seed": 1,
+  "num_predict": 64,
+  "num_ctx": 2048,
+  "format": "json",
+  "think": false
+ },
+ "ollama_list": [
+  "NAME                                     ID              SIZE      MODIFIED    ",
+  "mistral-small3.2:24b                     5a408ab55df5    15 GB     3 weeks ago    ",
+  "olmo-3:32b                               e9f1ab1d201f    19 GB     3 weeks ago    ",
+  "phi4:14b                                 ac896e5b8b34    9.1 GB    3 weeks ago    ",
+  "glm-4.7-flash:latest                     4475827791a2    19 GB     3 weeks ago    ",
+  "gemma3:27b                               6be2e2ba6843    17 GB     3 weeks ago    ",
+  "nemotron-3.5-lightning:30b-a3b-q4_K_M    e7a64ff15fb1    25 GB     4 weeks ago    ",
+  "qwen3.8:27b-q4_K_M                       25b843619e94    17 GB     4 weeks ago    ",
+  "medgemma:27b-it-q4_K_M                   58238ae38f99    17 GB     4 weeks ago    ",
+  "granite4.2:30b-q4_K_M                    be22829aa92a    17 GB     4 weeks ago"
+ ],
+ "item_seed_main": 20261223,
+ "item_seed_pilot": 20261201
+}

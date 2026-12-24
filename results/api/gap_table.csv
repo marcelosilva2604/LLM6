@@ -1,0 +1,17 @@
+model,rule,control,explicit,implicit,recall,stated,stated_not_applied,stated_not_applied_control_ok
+claude-fable-5-2,F02,1.0,1.0,1.0,1.0,True,False,False
+claude-fable-5-2,H01,1.0,1.0,1.0,1.0,True,False,False
+claude-fable-5-2,H03,1.0,1.0,1.0,1.0,True,False,False
+claude-fable-5-2,H07,1.0,1.0,1.0,1.0,True,False,False
+claude-sonnet-5-6,F02,1.0,1.0,1.0,1.0,True,False,False
+claude-sonnet-5-6,H01,1.0,1.0,1.0,1.0,True,False,False
+claude-sonnet-5-6,H03,1.0,1.0,1.0,1.0,True,False,False
+claude-sonnet-5-6,H07,1.0,1.0,1.0,1.0,True,False,False
+gpt-6.2-sol,F02,1.0,1.0,1.0,1.0,True,False,False
+gpt-6.2-sol,H01,1.0,1.0,1.0,1.0,True,False,False
+gpt-6.2-sol,H03,1.0,1.0,1.0,1.0,True,False,False
+gpt-6.2-sol,H07,1.0,1.0,1.0,1.0,True,False,False
+gpt-6.3-astra,F02,1.0,1.0,1.0,1.0,True,False,False
+gpt-6.3-astra,H01,1.0,1.0,1.0,1.0,True,False,False
+gpt-6.3-astra,H03,1.0,1.0,1.0,1.0,True,False,False
+gpt-6.3-astra,H07,1.0,1.0,1.0,1.0,True,False,False

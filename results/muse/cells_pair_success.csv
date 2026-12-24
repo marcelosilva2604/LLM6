@@ -1,0 +1,13 @@
+model,rule,role,condition,n_pairs,k,p,lo,hi,item_acc,same_answer
+muse-glimmer-1.5:30b-q4_K,F02,switch,control,16,16,1.0,0.7940927857921772,1.0,1.0,0.0
+muse-glimmer-1.5:30b-q4_K,F02,switch,explicit,16,11,0.6875,0.41337936354864135,0.8898300452828825,0.84375,0.3125
+muse-glimmer-1.5:30b-q4_K,F02,switch,implicit,16,15,0.9375,0.697679261565468,0.9984188882772341,0.96875,0.0625
+muse-glimmer-1.5:30b-q4_K,H01,switch,control,16,16,1.0,0.7940927857921772,1.0,1.0,0.0
+muse-glimmer-1.5:30b-q4_K,H01,switch,explicit,16,16,1.0,0.7940927857921772,1.0,1.0,0.0
+muse-glimmer-1.5:30b-q4_K,H01,switch,implicit,16,16,1.0,0.7940927857921772,1.0,1.0,0.0
+muse-glimmer-1.5:30b-q4_K,H03,switch,control,16,16,1.0,0.7940927857921772,1.0,1.0,0.0
+muse-glimmer-1.5:30b-q4_K,H03,switch,explicit,16,16,1.0,0.7940927857921772,1.0,1.0,0.0
+muse-glimmer-1.5:30b-q4_K,H03,switch,implicit,16,16,1.0,0.7940927857921772,1.0,1.0,0.0
+muse-glimmer-1.5:30b-q4_K,H07,switch,control,16,16,1.0,0.7940927857921772,1.0,1.0,0.0
+muse-glimmer-1.5:30b-q4_K,H07,switch,explicit,16,14,0.875,0.6165237631507364,0.9844863961845861,0.9375,0.125
+muse-glimmer-1.5:30b-q4_K,H07,switch,implicit,16,16,1.0,0.7940927857921772,1.0,1.0,0.0

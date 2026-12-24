@@ -1,0 +1,9 @@
+model,k,rule,cell,n_pairs
+gemma3:27b,1,H01,tga_only_YN,16
+glm-4.7-flash:latest,0,H01,tga_only_YN,16
+granite4.2:30b-q4_K_M,6,H01,tga_only_YN,16
+medgemma:27b-it-q4_K_M,1,H01,tga_only_YN,16
+mistral-small3.2:24b,2,H01,tga_only_YN,16
+nemotron-3.5-lightning:30b-a3b-q4_K_M,2,H01,tga_only_YN,16
+phi4:14b,1,H01,tga_only_YN,16
+qwen3.8:27b-q4_K_M,5,H01,tga_only_YN,16

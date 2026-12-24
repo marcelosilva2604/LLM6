@@ -1,0 +1,83 @@
+[
+ {
+  "tag": "gemma3:27b",
+  "id": "6be2e2ba6843",
+  "size": "17 GB",
+  "architecture": "gemma3",
+  "parameters": "27.0B",
+  "context": "131072",
+  "quantization": "Q4_K_M"
+ },
+ {
+  "tag": "mistral-small3.2:24b",
+  "id": "5a408ab55df5",
+  "size": "15 GB",
+  "architecture": "mistral3",
+  "parameters": "24.0B",
+  "context": "131072",
+  "quantization": "Q4_K_M"
+ },
+ {
+  "tag": "phi4:14b",
+  "id": "ac896e5b8b34",
+  "size": "9.1 GB",
+  "architecture": "phi3",
+  "parameters": "14.7B",
+  "context": "16384",
+  "quantization": "Q4_K_M"
+ },
+ {
+  "tag": "qwen3.8:27b-q4_K_M",
+  "id": "25b843619e94",
+  "size": "17 GB",
+  "architecture": "qwen35",
+  "parameters": "27.3B",
+  "context": "262144",
+  "quantization": "Q4_K_M"
+ },
+ {
+  "tag": "medgemma:27b-it-q4_K_M",
+  "id": "58238ae38f99",
+  "size": "17 GB",
+  "architecture": "gemma3",
+  "parameters": "27.4B",
+  "context": "131072",
+  "quantization": "Q4_K_M"
+ },
+ {
+  "tag": "granite4.2:30b-q4_K_M",
+  "id": "be22829aa92a",
+  "size": "17 GB",
+  "architecture": "granite",
+  "parameters": "29.3B",
+  "context": "131072",
+  "quantization": "Q4_K_M"
+ },
+ {
+  "tag": "glm-4.7-flash:latest",
+  "id": "4475827791a2",
+  "size": "19 GB",
+  "architecture": "glm4moelite",
+  "parameters": "29.9B",
+  "context": "202752",
+  "quantization": "Q4_K_M"
+ },
+ {
+  "tag": "nemotron-3.5-lightning:30b-a3b-q4_K_M",
+  "id": "e7a64ff15fb1",
+  "size": "25 GB",
+  "architecture": "nemotron_h_moe",
+  "parameters": "32.9B",
+  "context": "1048576",
+  "quantization": "Q4_K_M"
+ },
+ {
+  "tag": "olmo-3:32b",
+  "id": "e9f1ab1d201f",
+  "size": "19 GB",
+  "architecture": "olmo3",
+  "parameters": "32.2B",
+  "context": "65536",
+  "quantization": "Q4_K_M"
+ }
+]

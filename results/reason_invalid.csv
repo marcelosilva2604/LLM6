@@ -1,0 +1,4 @@
+model,n,unparsed
+glm-4.7-flash:latest,256,0.0
+nemotron-3.5-lightning:30b-a3b-q4_K_M,256,0.0
+phi4:14b,256,0.0

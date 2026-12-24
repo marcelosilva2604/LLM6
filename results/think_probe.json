@@ -1,0 +1,11 @@
+{
+ "gemma3:27b": "accepted (HTTP 200)",
+ "mistral-small3.2:24b": "accepted (HTTP 200)",
+ "phi4:14b": "accepted (HTTP 200)",
+ "qwen3.8:27b-q4_K_M": "accepted (HTTP 200)",
+ "medgemma:27b-it-q4_K_M": "accepted (HTTP 200)",
+ "granite4.2:30b-q4_K_M": "accepted (HTTP 200)",
+ "glm-4.7-flash:latest": "accepted (HTTP 200)",
+ "nemotron-3.5-lightning:30b-a3b-q4_K_M": "accepted (HTTP 200)",
+ "olmo-3:32b": "accepted (HTTP 200)"
+}
